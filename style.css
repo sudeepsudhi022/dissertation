@@ -1,0 +1,886 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: poppins;
+}
+header{
+    width: 100%;
+    height: 100%;
+    background-color: #018989;
+    color: #fff;
+    text-align: center;
+   
+}
+header .header-nav{
+    padding: 8px;
+}
+.header-nav span{
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    font-size: 20px;
+}
+.header-nav p{
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+nav.nav-bar{
+    width: 100%;
+    /* min-height: 140px; */
+    background-color: #018989 !important;
+    /* background-image: -webkit-repeating-radial-gradient(center center, rgba(0, 0, 0, .2), rgba(0, 0, 0, .2) 1px, transparent 1px, transparent 100%);
+    background-image: -moz-repeating-radial-gradient(center center, rgba(0, 0, 0, .2), rgba(0, 0, 0, .2) 1px, transparent 1px, transparent 100%);
+    background-image: -ms-repeating-radial-gradient(center center, rgba(0, 0, 0, .2), rgba(0, 0, 0, .2) 1px, transparent 1px, transparent 100%);
+    background-image: repeating-radial-gradient(center center, rgba(0, 0, 0, .2), rgba(0, 0, 0, .2) 1px, transparent 1px, transparent 100%);
+    -webkit-background-size: 3px 5px; */
+    /* max-height: 180px; */
+    /* overflow: hidden; */
+    color: #fff !important;
+    font-weight: 600;
+}
+.nav-link{
+    color: #f1f7f7 !important;
+    margin-right: 20px;
+}
+.nav-bar img{
+    width: 80%;
+    height: 50px;
+    overflow: hidden;
+    object-fit: contain;
+}
+.dropdown-menu.show {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr); 
+    column-gap: 20px; 
+    padding: 10px 20px; 
+    border: none;
+}
+
+.dropdown-section {
+    padding: 5px;
+}
+.dropdown-item {
+    color: #fff !important;
+    margin: 20px 0px;
+}
+.dropdown-section h6 {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+.dropdown-menu[data-bs-popper] {
+    top: 100%;
+    left: 0;
+    background-color: #4b0082;
+    color: #fff !important;
+   
+}
+.menu1[data-bs-popper] {
+    top: 100%;
+    left: 0px;
+    background-color: #018989;
+    color: #fff !important;
+}
+.dropdown-item:hover{
+    border: 1px solid #fff !important;
+    background-color: #4b0082 !important;
+    transition: all 1s linear;
+    transform: rotate(5deg);
+}
+
+/*****------------------------banner-------------------------*****/  
+section.banner {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, #0b0b0b83, #1a1a1b98, #1f1e1e8d), url(Image/bg1.webp);
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    animation: background-blinker 30s linear infinite;  /* Increased duration for slow effect */
+}
+
+@keyframes background-blinker {
+    10% {
+        background: linear-gradient(to top, #0b0b0b83, #1a1a1b98, #1f1e1e8d), url(Image/bg3.jpg);
+width: 100%;
+    height: 100%;
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    }
+    25% {
+        background: linear-gradient(to top, #0b0b0b83, #1a1a1b98, #1f1e1e8d), url(Image/bg2.jpg);
+width: 100%;
+    height: 100%;
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    }
+    50% {
+        background: linear-gradient(to top, #0b0b0b83, #1a1a1b98, #1f1e1e8d), url(Image/bg1.webp);
+width: 100%;
+    height: 100%;
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    }
+    75% {
+        background: linear-gradient(to top, #0b0b0b83, #1a1a1b98, #1f1e1e8d), url(Image/bg3.jpg);
+width: 100%;
+    height: 100%;
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    }
+    100% {
+        background: linear-gradient(to top, #0b0b0b83, #1a1a1b98, #1f1e1e8d), url(Image/bg1.webp);
+        width: 100%;
+    height: 100%;
+    background-attachment: scroll;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    }
+}
+
+.banner h1{
+    color: #fff;
+    font-size: 50px;
+    font-weight: 800;
+    padding-top: 10%;
+    
+}
+.banner h3{
+    color: #fff;
+    font-size: 30px;
+    font-weight: 800;
+    padding-top: 10%;
+}
+.banner p{
+    color: #fff;
+    font-size: 25px;
+    padding-top: 3%;
+    font-weight: 600;
+}
+.banner li{
+    font-size: 20px;
+}
+.banner button{
+    width: 20%;
+    padding: 10px;
+    background-color: #801e1e;
+    color: #fff;
+    border: none;
+    margin: 4% 0px;
+    font-weight: 600;
+    
+}
+.banner-link{
+    width: 80px;
+    height: 40px;
+  -webkit-text-fill-color: transparent;
+  position: fixed;
+  top: 200px;
+  right: 1%;
+    border-radius: 0px 20px 20px 0px;
+    text-align: center;
+}
+
+.banner-link .bi-whatsapp{
+    font-weight: 800 !important;
+    background: linear-gradient(45deg, #25D366, #128C7E);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    padding: 20px !important;
+    font-size: 30px !important;
+
+}
+
+
+.banner-link .bi-instagram{
+    font-weight: 800 !important;
+    background: linear-gradient(45deg, #f58529, #f77737, #fc00d1, #833ab4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    padding: 20px !important;
+    font-size: 30px !important;
+
+}
+
+.banner-link .bi-twitter-x{
+    font-weight: 800 !important;
+    background: linear-gradient(45deg, #000000, #14171A);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    padding: 20px !important;
+    font-size: 30px !important;
+ 
+}
+
+.banner-link .bi-facebook{
+    font-weight: 800 !important;
+    background: linear-gradient(45deg, #1877F2, #4267B2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    padding: 20px !important;
+    font-size: 30px !important;
+   
+}
+
+.banner-link .bi-youtube{
+    font-weight: 800 !important;
+    background: linear-gradient(45deg, #FF0000, #FF3A44);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    padding: 20px !important;
+    font-size: 30px !important;
+    
+}
+/*-----------------section1------------------- */
+.H-line{
+    width: 20%;
+    border-bottom: 2px solid #018989;
+}
+.section1{
+    width: 100%;
+    height: 100%;
+}
+.section1 h2{
+    text-align: center;
+    font-weight: 900;
+    margin-top: 3% ;
+    font-size: 2.6rem;
+    color: #4b0082;
+}
+.section1 .card{
+    width: 100%;
+    height: 100%;
+    padding: 1%;
+    margin: auto;
+    border: none;
+    box-shadow: inset 0px 0px 5px 5px #018989;
+}
+.section1 .card img{
+    width: 80%;
+    margin: auto;
+    height: 150px;
+    object-fit: contain;
+}
+.section1 .card h4{
+    text-align: center;
+    font-size: 2rem;
+}
+.section1 .card p{
+    text-align: justify;
+}
+/*-----------------section2------------------- */
+.section2{
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+}
+.section2 h2{
+    text-align: center;
+    font-weight: 900;
+    margin-top: 3% ;
+    font-size: 2.6rem;
+    color: #4b0082;
+}
+
+
+.services {
+    display: none;
+}
+
+#title-page {
+    display: block;
+}
+
+.service-content{
+    border: 2px solid #000;
+    background-color: #4b008238;
+    padding: 20px;
+    overflow: scroll;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    height: 500px;
+}
+.service-content h1{
+    font-size: 30px;
+    font-weight: 700;
+    color: #000;
+    text-align: center;
+}
+.service-content p{
+    text-align: justify;
+}
+.service-content1 p button{
+    width: 80%;
+    height: 100%;
+    padding: 3%;
+    background-color: #018989;
+    color: #fff;
+    border: none;
+    box-shadow: 5px 9px 2px 0px #0c312e;
+}
+.service-content1 p.one-arrow{
+    width: 10%;
+    height: 50px;
+    background-color: red;
+}
+.arrow {
+    display: inline-block;
+    margin-left: 20px;
+    transition: transform 0.3s ease;
+    font-size: 30px;
+    color: black;
+    position: absolute;
+    right: 1000px;
+}
+
+.arrow.up {
+    transform: rotate(90deg) translateY(-15px); 
+    color: #4b0082;
+    
+}
+/*--------section3-------------- */
+.section3{
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+}
+.section3 h2{
+    text-align: center;
+    font-weight: 900;
+    margin-top: 3% ;
+    font-size: 2.6rem;
+    color: #4b0082;
+}
+.section3 h2 a{
+    text-decoration: none;
+    font-weight: 900;
+    margin-top: 3% ;
+    font-size: 2.6rem;
+    color: #4b0082;
+}
+
+.section3 button{
+    width: 100%;
+    padding: 20px;
+    color: #000;
+    border: none;
+    box-shadow: 2px 2px 10px #675656;
+}
+.section3 button a{
+    text-decoration: none;
+    color: #000;
+    font-size: 30px;
+    font-weight: 800;
+    
+}
+.section3 figure img{
+    width: 100%;
+}
+/*--------section4-------------- */
+.section4{
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    background-color: #018989;
+    text-align: center;
+}
+.section4 h2{
+    text-align: center;
+    font-weight: 900;
+    margin-top: 3% ;
+    font-size: 2.6rem;
+    color: #4b0082;
+}
+.section4 .card{
+    padding: 2%;
+    width: 100%;
+    height: 100%;
+}
+.section4 .card img{
+    margin-top: 20px;
+    width: 50%;
+    margin: 20px auto;
+    border-radius: 50%;
+    box-shadow: 1px 1px 20px #4b0082;
+    padding: 5px;
+}
+.section4 .card a{
+    text-decoration: none;
+    color: #4b0082;
+    text-align: center;
+}
+.section4 .card h6{
+    font-size: 20px;
+}
+/*--------section5-------------- */
+.section5{
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+}
+.section5 h2{
+    text-align: center;
+    font-weight: 900;
+    margin-top: 3% ;
+    font-size: 2.6rem;
+    color: #4b0082;
+}
+.accordion-item:first-of-type>.accordion-header .accordion-button {
+    border-top-left-radius: none;
+    border-top-right-radius: none;
+    background: #018989;
+}
+.accordion-button:not(.collapsed) {
+    color: var(--bs-accordion-active-color);
+    background-color: var(--bs-accordion-active-bg);
+    box-shadow: inset 0 calc(-1* var(--bs-accordion-border-width)) 0 var(--bs-accordion-border-color);
+    background:  #4b0082!important;
+    color: #fff !important;
+}
+.accordion-item:last-of-type>.accordion-header .accordion-button.collapsed {
+    border-bottom-right-radius: none;
+    border-bottom-left-radius: none;
+    background: #018989;
+}
+.accordion-button {
+    background-color: #018989 !important;
+    color: #fff !important;
+}
+
+/*---------section6----------- */
+.section6{
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+}
+.section6 h2{
+    text-align: center;
+    font-weight: 900;
+    margin-top: 3% ;
+    font-size: 2.6rem;
+    color: #4b0082;
+}
+.section6 .item .card{
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+.section6 .item .card img{
+    width: 60%;
+    margin: auto;
+}
+/*---------section7----------- */
+.section7{
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    /* background-color: #018989; */
+}
+.section7 .number-faster{
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    box-shadow: 1px 1px 10px gray;
+    padding: 20px;
+    border-radius: 20px;
+    background-image: url(Image/bg6.png);
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.number-faster .counter{
+    font-size: 50px;
+    color: #018989;
+    padding: 60px;
+}
+.number-faster p{
+    color: #4b0082;
+}
+.section7 h2{
+    text-align: center;
+    font-weight: 900;
+    margin-top: 3% ;
+    font-size: 2.6rem;
+    color: #4b0082;
+}
+.section7 p{
+    color: #000;
+    font-size: 16px;
+    text-align: justify;
+}
+.section7 img{
+    width: 50%;
+    height: 400px;
+    object-fit: contain;
+}
+/*---------section8----------- */
+.section8{
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    
+}
+.section8 h2{
+    text-align: center;
+    font-weight: 900;
+    margin-top: 3% ;
+    font-size: 2.6rem;
+    color: #4b0082;
+}
+.section8 .item .card{
+    width: 100%;
+    height: 100%;
+    border: none;
+    text-align: center;
+}
+
+/*-----breadcrumb--------- */
+nav.breadcrumbs{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(148, 112, 112, 0.367) !important;
+    /* padding: 5px !important; */
+    margin-top: 30px;
+}
+nav ol.breadcrumb{
+    padding: 5px !important;
+    margin-top: 15px;
+}
+
+/*------------All-Dissertation-Help-------------*/
+.All-Dissertation-Help{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    margin: 30px 0px;
+}
+.All-Dissertation-Help figure img{
+    width: 100%;
+    height: 500px;
+    object-fit: contain;
+}
+.All-Dissertation-Help h2{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    color: #018989;
+}
+.All-Dissertation-Help h3{
+    color: #4b0082;
+    font-weight: 600;
+}
+
+/*---------------*/
+.All-Dissertation-Help .direct-order {
+    height: 100vh;
+    position: -webkit-sticky; 
+    position: sticky;
+    top: 20px; 
+    /*width: 300px;*/
+    z-index: 10;
+    box-shadow: 1px 1px 10px gray;
+    border-radius: 10px;
+}
+.Steps-of-Dissertation{
+    width: 100%;
+    height: 100%;
+    padding: 3%;
+}
+.Steps-of-Dissertation h2{
+    text-align: center;
+    font-weight: 900;
+    margin-top: 1% ;
+    font-size: 2.6rem;
+    color: #4b0082;
+}
+.Steps-of-Dissertation  img{
+    width: 80%;
+    height: 350px;
+    margin: auto;
+    object-fit: contain;
+    text-align: center;
+}
+.Steps-of-Dissertation p{
+    text-align: justify;
+}
+.Steps-of-Dissertation h4{
+    font-size: 35px;
+    font-weight: 700;
+    color: #018989;
+    
+}
+@media only screen and (max-width:768px) {
+    .All-Dissertation-Help .direct-order {
+        height: 100%;
+    box-shadow: 1px 1px 10px gray;
+    border-radius: 10px;
+}
+}
+footer{
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    background-color: #01898947;
+}
+footer h5{
+    color: #4b0082;
+    font-size: 25px;
+}
+footer p a {
+    text-decoration: none;
+    color: #000;
+    transition: all 0.3s ease; 
+    transform: rotate(20deg);
+}
+
+footer p a:hover {
+    color: #4b0082;              
+    border-bottom: 1px solid red; 
+    transform: rotate(10deg);      
+}
+.end-footer{
+    width: 100%;
+    height: 100%;
+}
+.end-footer p a{
+    color: #4b0082;
+    font-weight: 500;
+    margin: 10px;
+}
+.end-footer p {
+    color: #4b0082;
+    font-weight: 500;
+    margin: 10px;
+}
+
+.listoftopics
+{
+    width:100%;
+    height:100%;
+    padding:10px 10px 10px 10px;
+    box-sizing:border-box;
+/*            font-size:18px;*/
+    font-family: Poppins;
+    
+
+}
+.listoftopics p
+{
+color: #000;
+text-align: justify;
+/*box-shadow: 10px;*/
+/*border: 1px solid;*/
+/*box-shadow: inherit;*/
+padding: 25px 7px 25px 10px;
+
+
+}
+.listoftopics p:hover
+{
+border-bottom:1px solid black;
+cursor:pointer;
+color:blue;
+}
+.contact-banner{
+    width: 100%;
+    height: 400px;
+    background-image: linear-gradient(45deg, #821e1e96, #20559380), url(Image/bg2.jpg);
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+    background-position: center;
+    margin: auto;
+}
+.contact-banner h1{
+    text-align: center;
+    color: #ffffffd3;
+    font-weight: 900;
+    font-size: 5rem;
+    width: 80%;
+    margin: 0px auto;
+    margin-top: 6%;
+}
+.contact{
+    margin: auto;
+}
+.contact .form-control{
+    
+    border-bottom: 1px solid #018989;
+    background: transparent;
+}
+.contact .form-control:focus{
+    background-color: #01898919;
+    border-bottom: 1px solid #fff;
+    color: #000000;
+    font-weight: 600;
+}
+.contact label{
+    font-weight: 800; 
+}
+.contact .validation-msg{
+    text-align: start;
+    color: red;
+}
+.contact-address p {
+    text-align: center;
+    font-size: 20px;
+}
+.contact-address p i{
+    font-size: 35px;
+}
+.contact-address h5{
+    text-align: center;
+    font-weight: 600;
+    padding: 10px;
+}
+.contact-address h3{
+    text-align: center;
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+.contact h3{
+    text-align: center;
+    font-weight: 700;
+}
+.contact #numberValid {
+    color: red;
+}
+.order h3{
+    text-align: center;
+    color: #018989;
+    font-size: 45px;
+    font-weight: 700;
+    padding: 5px;
+}
+
+/*-------order--------- */
+.order .validation-msg{
+    color: red;
+}
+.order h4{
+    font-weight: 700;
+    font-size: 25px;
+}
+.order label{
+    font-size: 20px;
+    font-weight: 600;
+    padding: 15px 0px;
+}
+/* .order .order-form{
+    border-right: 1px solid gray;
+} */
+.order #error-message {
+    color: red;
+}
+.order #error-messages {
+    color: red;
+}
+.login{
+    /* text-align: center; */
+    padding: 20px;
+    margin: auto;
+}
+.login form{
+    box-shadow: inset 1px 1px 10px #018989;
+    padding: 20px;
+    width: 60%;
+    border-radius: 20px;
+    margin: auto;
+}
+.login input{
+    /* text-align: center;
+    margin: auto; */
+}
+.login h3{
+    padding: 20px;
+    font-weight: 600;
+    color: #018989;
+    text-align: center;
+}
+.login .g-recaptcha{
+    /* position: relative;
+    left: 20%; */
+}
+.login label{
+    text-align: left !important;
+    font-weight: 600;
+    padding: 2% 0;
+}
+.login .linking p{
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+.login #submit_btn {
+    width: 50%;
+}
+.login-details .login-details1{
+    width: 80%;
+    box-shadow: inset 1px 1px 10px #018989;
+    padding: 20px;
+    border-radius: 20px;
+    margin: auto;
+}
+.login-details h3{
+    padding: 20px;
+    font-weight: 600;
+    color: #018989;
+    text-align: center;
+}
+.login-details{
+    padding: 20px;
+    margin: auto;
+}
+.login-details1 ul li{
+    padding: 10px;
+}
+.order-form #error-messages {
+    color: green;
+}
+
+
+/* Tutor Register */
+.tutor{
+    width: 100%;
+    height: 100%;
+    padding: 20px 0px
+}
+.tutor h1{
+    text-align: center;
+    background-color: red;
+    color: #fff;
+    font-weight: 600;
+    padding: 10px;
+}
+.tutor label{
+    font-weight: 600;
+    font-size: 20px;
+}
+.tutor-btn{
+    text-align: center;
+    width: 50%;
+    margin: auto;
+    padding: 10px;
+    background-color: orange;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+}
